@@ -5,9 +5,9 @@
   "scripts": {
     "ng": "ng",
     "serve": "lite-server -c=bs-config.json",
-    "start-all": "concurrently --kill-others \"npm run serve\" \"ng serve\"",
-    "start": "ng serve",
-    "build": "ng build",
+    "start-all": "node init && concurrently --kill-others \"npm run serve\" \"ng serve\"",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"
